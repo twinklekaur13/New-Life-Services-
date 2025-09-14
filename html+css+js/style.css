@@ -1,0 +1,271 @@
+
+body {
+  font-family: 'loud', sans-serif;
+}
+.custom-header {
+  background: rgb(3, 49, 130);
+}
+.nav-link:hover {
+  color: rgb(255, 111, 0) !important;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #040201;
+}
+h1, h2, h3, h4, h5 {
+  font-weight: 700;
+}
+p {
+  font-weight: 300;
+}
+.text-orange {
+  color: orange;
+}
+.btn-orange {
+  background: orange;
+  color: #fff;
+  font-weight: bold;
+}
+.btn-orange:hover {
+  background: darkorange;
+}
+
+/* Slider */
+#slider {
+  margin-top: 56px; 
+}
+
+.slider-img {
+  height: 100vh;        
+  width: 100%;
+  object-fit: cover;    
+}
+
+.carousel-caption {
+  bottom: 20%;
+  background: rgba(0, 0, 0, 0.5); 
+  padding: 20px 30px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.carousel-caption h2 {
+  color: orange;
+  font-weight: 700;
+}
+
+.carousel-caption p {
+  color: #fff;
+  font-size: 1.1rem;
+}
+/* valuessec */
+
+.value-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  height: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.value-box:hover {
+  transform: translateY(-10px);
+}
+
+.value-box h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.value-box p {
+  font-size: 0.9rem;
+}ore Values - Attractive Styling */
+
+#values {
+  background: linear-gradient(to right, #f9f9f9, #ffffff);
+  padding: 60px 0;
+}
+
+#values h3 {
+  color: orange;
+  font-weight: 700;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+#values h3::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: navy;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+/* Value Box */
+.value-box {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  height: 100%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+  border-top: 5px solid orange;
+}
+
+.value-box i {
+  color: rgb(255, 165, 0);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.value-box:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+  border-top: 5px solid navy;
+}
+
+.value-box:hover i {
+  color: navy;
+  transform: rotate(10deg) scale(1.2);
+}
+
+.value-box h5 {
+  font-weight: 700;
+  margin-top: 15px;
+  color: #333;
+}
+
+.value-box p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Scroll Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.value-box {
+  opacity: 0;
+  animation: fadeUp 1s ease forwards;
+}
+
+.value-box:nth-child(1) { animation-delay: 0.2s; }
+.value-box:nth-child(2) { animation-delay: 0.4s; }
+.value-box:nth-child(3) { animation-delay: 0.6s; }
+.value-box:nth-child(4) { animation-delay: 0.8s; }
+
+
+
+
+
+/* Services */
+.service-card {
+  transition: transform 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+}
+#services .card {
+  height: 100%; 
+  display: flex;
+  flex-direction: column;
+}
+
+#services .card-body {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+}
+
+#services .card h5 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+#services .card p {
+  font-size: 0.95rem;
+}
+
+.services-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  overflow: hidden;
+}
+
+.services-card img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.services-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.services-card .card-body {
+  padding: 20px;
+}
+
+.services-card h5 {
+  font-weight: bold;
+  color: #ff4f23;
+  margin-bottom: 10px;
+}
+
+.services-card p {
+  color: #555;
+  font-size: 14px;
+}
+
+.services-icon {
+  font-size: 40px;
+  color: #ff5100;
+  margin-bottom: 15px;
+}
+
+
+/* Gallery */
+.gallery-img {
+  transition: transform 0.5s, opacity 0.5s;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Donation */
+.donate-section {
+  background: rgb(6, 48, 140);
+}
+/* Section Titles */
+section h2, 
+section h3, 
+section h4 {
+  color: rgb(255, 106, 0);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
