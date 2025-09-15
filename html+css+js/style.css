@@ -31,34 +31,47 @@ p {
   background: darkorange;
 }
 
-/* Slider */
-#slider {
-  margin-top: 56px; 
-}
-
-.slider-img {
-  height: 100vh;        
+ /* slider */
+.slider-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  object-fit: cover;    
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
 }
 
 .carousel-caption {
+  z-index: 2;
   bottom: 20%;
-  background: rgba(0, 0, 0, 0.5); 
-  padding: 20px 30px;
-  border-radius: 10px;
-  display: inline-block;
+}
+
+.slider-img {
+  height: 100vh;
+  object-fit: cover;
 }
 
 .carousel-caption h2 {
-  color: orange;
-  font-weight: 700;
+  font-size: 3rem;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
 }
 
 .carousel-caption p {
-  color: #fff;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
 }
+
+.btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+
 /* valuessec */
 
 .value-box {
@@ -268,4 +281,141 @@ section h4 {
   color: rgb(255, 106, 0);
   font-weight: 700;
   margin-bottom: 20px;
+}
+
+.floating-bg {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: transparent;
+  z-index: -1;
+  overflow: hidden;
+}
+.floating-bg::before, .floating-bg::after {
+  content: "";
+  position: absolute;
+  width: 300px; height: 300px;
+  background: rgba(255, 165, 0, 0.15);
+  border-radius: 50%;
+  animation: float 10s infinite alternate;
+}
+.floating-bg::after {
+  width: 400px; height: 400px;
+  left: 60%; top: 20%;
+  background: rgba(3, 49, 130, 0.2);
+  animation-duration: 12s;
+}
+@keyframes float {
+  from { transform: translateY(0) rotate(0); }
+  to { transform: translateY(-60px) rotate(360deg); }
+}
+.services-card {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+.services-card:hover {
+  transform: rotateY(10deg) rotateX(5deg) scale(1.05);
+}
+
+
+blockquote {
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #333;
+}
+.blockquote-footer {
+  margin-top: 10px;
+  color: orange;
+  font-weight: bold;
+}
+
+.btn-animated {
+  background: linear-gradient(270deg, orange, darkorange, navy);
+  background-size: 600% 600%;
+  animation: gradientMove 8s ease infinite;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.parallax {
+  background: url("img/gallery2.jpeg") no-repeat center center / cover fixed;
+  min-height: 400px;
+}
+
+/* translucent Header */
+
+.custom-header {
+  background: rgba(3, 49, 130, 0.7);
+  backdrop-filter: blur(12px);
+  padding: 18px 0;
+  transition: all 0.6s ease;
+}
+
+
+.custom-header.shrink {
+  padding: 8px 0;
+  background: rgba(3, 49, 130, 0.95);
+  box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+}
+
+/*  Logo */
+.brand-icon {
+  color: orange;
+  font-size: 1.4rem;
+}
+.navbar-brand {
+  color: #fff !important;
+  font-size: 1.4rem;
+  transition: font-size 0.3s ease;
+}
+.custom-header.shrink .navbar-brand {
+  font-size: 1.2rem;
+}
+
+/* link */
+.nav-link {
+  position: relative;
+  color: #fff !important;
+  font-weight: 500;
+  margin: 0 8px;
+  transition: color 0.3s ease;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: orange;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+.nav-link:hover {
+  color: orange !important;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+
+
+/* button */
+.cta-btn {
+  background: orange;
+  color: #fff !important;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+.cta-btn:hover {
+  background: #ff9800;
+  box-shadow: 0 0 12px rgba(255, 152, 0, 0.6);
+  transform: scale(1.05);
 }
