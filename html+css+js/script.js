@@ -17,7 +17,6 @@ const observer = new IntersectionObserver(entries => {
 });
 elements.forEach(el => observer.observe(el));
 
-// Shrinking header on scroll
 window.addEventListener("scroll", () => {
   const header = document.querySelector(".custom-header");
   if (window.scrollY > 60) {
